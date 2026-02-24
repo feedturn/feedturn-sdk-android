@@ -1,4 +1,4 @@
-package com.feedsense.sdk.core
+package com.feedturn.sdk.core
 
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext

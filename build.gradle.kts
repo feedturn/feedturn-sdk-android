@@ -5,7 +5,7 @@ plugins {
 }
 
 android {
-    namespace = "com.feedsense.sdk"
+    namespace = "com.feedturn.sdk"
     compileSdk = 34
 
     defaultConfig {
@@ -36,7 +36,7 @@ dependencies {
 publishing {
     publications {
         create<MavenPublication>("release") {
-            groupId = "com.feedsense"
+            groupId = "com.feedturn"
             artifactId = "sdk-android"
             version = "2.0.0"
         }

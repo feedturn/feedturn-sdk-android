@@ -1,4 +1,4 @@
-package com.feedsense.sdk.ui
+package com.feedturn.sdk.ui
 
 import android.content.Context
 import android.content.Intent
@@ -7,8 +7,8 @@ import android.widget.Button
 import android.widget.EditText
 import android.widget.LinearLayout
 import androidx.appcompat.app.AppCompatActivity
-import com.feedsense.sdk.core.ApiClient
-import com.feedsense.sdk.core.Config
+import com.feedturn.sdk.core.ApiClient
+import com.feedturn.sdk.core.Config
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.launch
@@ -34,7 +34,7 @@ class FeedbackActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
 
         val apiKey = intent.getStringExtra(EXTRA_API_KEY) ?: ""
-        val apiUrl = intent.getStringExtra(EXTRA_API_URL) ?: "https://api.feedsense.io"
+        val apiUrl = intent.getStringExtra(EXTRA_API_URL) ?: "https://api.feedturn.io"
         config = Config(apiKey = apiKey, apiUrl = apiUrl)
 
         val layout = LinearLayout(this).apply {

@@ -1,6 +1,6 @@
-package com.feedsense.sdk
+package com.feedturn.sdk
 
-import com.feedsense.sdk.core.Config
+import com.feedturn.sdk.core.Config
 import org.junit.Test
 import org.junit.Assert.*
 
@@ -9,7 +9,7 @@ class FeedSenseTest {
     fun `Config has correct default values`() {
         val config = Config(apiKey = "fs_test_key")
         assertEquals("fs_test_key", config.apiKey)
-        assertEquals("https://api.feedsense.io", config.apiUrl)
+        assertEquals("https://api.feedturn.io", config.apiUrl)
         assertEquals("#6366f1", config.primaryColor)
         assertEquals("en", config.locale)
     }

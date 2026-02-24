@@ -1,4 +1,4 @@
-package com.feedsense.sdk.detection
+package com.feedturn.sdk.detection
 
 import android.content.Context
 import android.hardware.Sensor

@@ -1,10 +1,10 @@
-package com.feedsense.sdk
+package com.feedturn.sdk
 
 import android.app.Application
 import android.content.Context
-import com.feedsense.sdk.core.Config
-import com.feedsense.sdk.detection.ShakeDetector
-import com.feedsense.sdk.ui.FeedbackActivity
+import com.feedturn.sdk.core.Config
+import com.feedturn.sdk.detection.ShakeDetector
+import com.feedturn.sdk.ui.FeedbackActivity
 
 /**
  * Main entry point for the FeedSense Android SDK.
@@ -20,7 +20,7 @@ object FeedSense {
     private lateinit var appContext: Context
     private var shakeDetector: ShakeDetector? = null
 
-    fun init(application: Application, apiKey: String, apiUrl: String = "https://api.feedsense.io") {
+    fun init(application: Application, apiKey: String, apiUrl: String = "https://api.feedturn.io") {
         appContext = application.applicationContext
         config = Config(apiKey = apiKey, apiUrl = apiUrl)
     }
